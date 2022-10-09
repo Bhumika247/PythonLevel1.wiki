@@ -1,4 +1,4 @@
-# Week 1
+# Week 1 : Algorithm, Output, Comments, Variable, Multiple String
 
 **How Computers Work?**
 
@@ -59,3 +59,12 @@ Syntax :
 * Camel Case : myLastName
 * Pascal Case : MyLastName
 * Snake Case : my_last_name
+
+**Multiple Line**
+> To print multiple lines in our print statement we need to use ''' ''' 
+<br> Example:
+<br> ''' 
+<br>     Hi, This is Sal!
+<br>     Hope you are having an amazing Sunday.
+<br>     Sundays are Fun Days because we learn something new in Python, on this day, every week. :)
+<br> '''
