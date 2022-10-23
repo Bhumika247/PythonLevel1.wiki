@@ -80,5 +80,10 @@
 <br> The same line can be written like following :
 <br>print("My name is {0}, I'm {1}".format("Sal",22))
 <br>print("My name is {name}, I'm {age}".format(name = "Sal", age = 22))
-<br> name = "Sal" , age = 22
+<br> name = "Sal"
+<br> age = 22
 <br> print(f"My name is {name} and I am {age} years old")
+<br> name = "Sal"
+<br> age = 22 
+<br> weight = 58.00
+<br> print("My name is %s and I am %d years old. My Weight is %f kg"%(name,age,weight))
