@@ -1,4 +1,4 @@
-# Week 2 : Simple Input , Simple Output, String Formatting
+# Topic 2 : Simple Input , Simple Output, String Formatting
 
 **Input**
 
