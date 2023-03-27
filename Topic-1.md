@@ -1,4 +1,4 @@
-# Week 1 : Algorithm, Output, Comments, Variable, Multiple String
+# Topic 1 : Algorithm, Output, Comments, Variable, Multiple String
 
 **How Computers Work?**
 
